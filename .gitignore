@@ -1,0 +1,2 @@
+deploy-keys/*
+!deploy-keys/README.md
