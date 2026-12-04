@@ -1,3 +1,3 @@
-# Task record
+# Redacted summary
 
-The source task is confidential. Its contents are withheld from this public repository pending a redacted summary.
+An internal weekly report reviews aggregate search interest and broad usage patterns. Specific queries, dates, measurements, and regional details are omitted.
