@@ -1,3 +1,5 @@
-# Task draft
+# Weekly Search Trends — Redacted Summary
 
-The source task is explicitly marked confidential. Its original contents are omitted from this public repository history.
+A weekly internal report reviewed de-identified, aggregate search activity and broad market-level patterns.
+
+Specific query text, reporting dates, measured values, market identifiers, and detailed trend categories are omitted.
