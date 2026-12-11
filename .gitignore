@@ -1,0 +1,5 @@
+# Deployment credentials are supplied by CI and must never be committed.
+/deploy-keys/*
+!/deploy-keys/README.md
+/.ssh/
+/.aws/
